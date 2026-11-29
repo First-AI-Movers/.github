@@ -188,38 +188,6 @@
       {
         "schema": "aeos-accepted-change/v1",
         "repository": "First-AI-Movers/agent-toolkit",
-        "protected_diff_sha256": "1cbbdeb8e9b337c615273154a3220219215e3aa511db58ee010a27ce7e8e4a88",
-        "paths": [
-          "scripts/flight_deck/governed_sessions.py"
-        ],
-        "issued_at": "2026-11-29T14:35:00Z",
-        "not_after": "2026-12-06T14:35:00Z",
-        "activation": "enabled",
-        "decision": "The operator's exact-head approval of this policy change accepts agent-toolkit PR 23979's exact protected change (#3052, batch 38): a live stuck managed Governor row carries the owner's reason on a display-only field (#20449).",
-        "carrier": {
-          "pull_request": 23979,
-          "head_sha": "abc38808557a2bccc0ec4fceb22c9f116820aa2c"
-        }
-      },
-      {
-        "schema": "aeos-accepted-change/v1",
-        "repository": "First-AI-Movers/agent-toolkit",
-        "protected_diff_sha256": "765fd3d1b0763d9c6b543e75171c2b1076376e7d2f541dea9e142219cdc5630f",
-        "paths": [
-          "scripts/flight_deck/remote_read.py"
-        ],
-        "issued_at": "2026-11-29T14:35:00Z",
-        "not_after": "2026-12-06T14:35:00Z",
-        "activation": "enabled",
-        "decision": "The operator's exact-head approval of this policy change accepts agent-toolkit PR 24618's exact protected change (#3052, batch 38): a node already being read is not reported failed to the second route asking (#19068, #15583).",
-        "carrier": {
-          "pull_request": 24618,
-          "head_sha": "be28e23066fc3cd0a35b4f8e86ec13901b47f103"
-        }
-      },
-      {
-        "schema": "aeos-accepted-change/v1",
-        "repository": "First-AI-Movers/agent-toolkit",
         "protected_diff_sha256": "5f33debb547b3318ab2d8b4c827f3e961c3c595a1ae960da87bc8f7e72607f6e",
         "paths": [
           "scripts/agent_relay/standing_seat_governor.py"
@@ -231,38 +199,6 @@
         "carrier": {
           "pull_request": 24950,
           "head_sha": "9f05f796d0b7aad5f158987fd2c5ccb570b2fad9"
-        }
-      },
-      {
-        "schema": "aeos-accepted-change/v1",
-        "repository": "First-AI-Movers/agent-toolkit",
-        "protected_diff_sha256": "bb81001b936075745e0bb9a661131387fc5d4f484da64fd0a690ef29dd231be3",
-        "paths": [
-          "scripts/agent_relay/machine_identity.py"
-        ],
-        "issued_at": "2026-11-29T14:35:00Z",
-        "not_after": "2026-12-06T14:35:00Z",
-        "activation": "enabled",
-        "decision": "The operator's exact-head approval of this policy change accepts agent-toolkit PR 24516's exact protected change (#3052, batch 38): a commit-identity refusal names its remedy, with a three-arm measured contract (#1988).",
-        "carrier": {
-          "pull_request": 24516,
-          "head_sha": "b7bd32af9b641fd711408c65fc9447aaf315988d"
-        }
-      },
-      {
-        "schema": "aeos-accepted-change/v1",
-        "repository": "First-AI-Movers/agent-toolkit",
-        "protected_diff_sha256": "04ee6903fbe9ceb3a77b6d12079f2db8d9e89ef4920fa7e3f7dd995e6f1fb9df",
-        "paths": [
-          "scripts/agent_relay/pr_open.py"
-        ],
-        "issued_at": "2026-11-29T14:35:00Z",
-        "not_after": "2026-12-06T14:35:00Z",
-        "activation": "enabled",
-        "decision": "The operator's exact-head approval of this policy change accepts agent-toolkit PR 24531's exact protected change (#3052, batch 38): stale reverts are refused before PR publication.",
-        "carrier": {
-          "pull_request": 24531,
-          "head_sha": "4fe600f4b83afc9b36f6559c9b4182b5b6aacd08"
         }
       },
       {
@@ -332,6 +268,18 @@
         "not_after": "2026-12-06T14:35:00Z",
         "activation": "enabled",
         "decision": "The operator's exact-head approval of this policy change accepts the exact protected change of agent-toolkit PR 24925 rebuilt behind PR 24869 and the 24782 rebuild (#3052, batch 38): a Cell whose root the launch guard refuses is parked, marker or not (#5497, #3100). It admits only on the work_placement.py image those two leave."
+      },
+      {
+        "schema": "aeos-accepted-change/v1",
+        "repository": "First-AI-Movers/agent-toolkit",
+        "protected_diff_sha256": "405b2d6a97f6103bde41785b228c19453a9baab5a32c7c6431fae0a3447f436a",
+        "paths": [
+          "scripts/flight_deck/governed_sessions.py"
+        ],
+        "issued_at": "2026-11-29T14:51:00Z",
+        "not_after": "2026-12-06T14:51:00Z",
+        "activation": "enabled",
+        "decision": "The operator's exact-head approval of this policy change accepts the exact protected change of the rebuild of agent-toolkit PR 24628 on main after PR 23979 landed (#3052, batch 39): the governed-sessions roster becomes data outside the protected closure, so a routine Cell add or retire needs no entry (#6949, #3352). It replaces the batch 38 digest 6e7884aa, whose pre-image 23979 changed. A successor carrier with the same protected bytes is admitted on this digest."
       }
     ]
   }
