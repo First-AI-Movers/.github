@@ -188,62 +188,15 @@
       {
         "schema": "aeos-accepted-change/v1",
         "repository": "First-AI-Movers/agent-toolkit",
-        "protected_diff_sha256": "6e7884aaef4093ecfbd55f617e91f0ffe251ff40c66be8195b76b4a36c46409e",
+        "protected_diff_sha256": "c0dd94fe3d51c65a093e8fd3a37c030542a5e81d63468b361166d6cd6ac515bb",
         "paths": [
-          "scripts/flight_deck/governed_sessions.py"
+          "scripts/agent_relay/cli.py",
+          "scripts/agent_relay/write_lane_execute.py"
         ],
-        "issued_at": "2026-11-29T14:35:00Z",
-        "not_after": "2026-12-06T14:35:00Z",
+        "issued_at": "2026-12-03T02:55:00Z",
+        "not_after": "2026-12-10T02:55:00Z",
         "activation": "enabled",
-        "decision": "The operator's exact-head approval of this policy change accepts the exact protected change of the rebuild of agent-toolkit PR 24628 on current main (#3052, batch 38): the governed-sessions roster becomes data outside the protected closure, so a routine Cell add or retire needs no entry (#6949, #3352). A successor carrier with the same protected bytes is admitted on this digest."
-      },
-      {
-        "schema": "aeos-accepted-change/v1",
-        "repository": "First-AI-Movers/agent-toolkit",
-        "protected_diff_sha256": "6c6b7cc93646153294438a0d0283534fd4ed8edfa2bcde1219abf2df4556b969",
-        "paths": [
-          "scripts/agent_relay/work_placement.py"
-        ],
-        "issued_at": "2026-11-29T14:35:00Z",
-        "not_after": "2026-12-06T14:35:00Z",
-        "activation": "enabled",
-        "decision": "The operator's exact-head approval of this policy change accepts the exact protected change of the rebuild of agent-toolkit PR 24782 on current main (#3052, batch 38): a Cell's memory is priced by its measured run demand and the one percentage budget (#5497, #3100). A successor carrier with the same protected bytes is admitted on this digest."
-      },
-      {
-        "schema": "aeos-accepted-change/v1",
-        "repository": "First-AI-Movers/agent-toolkit",
-        "protected_diff_sha256": "7b5e71fa57e281f3b51b57259d24f2f54551d7ef42c2683fe260eb0b79bd1d10",
-        "paths": [
-          "scripts/agent_relay/work_placement.py"
-        ],
-        "issued_at": "2026-11-29T14:35:00Z",
-        "not_after": "2026-12-06T14:35:00Z",
-        "activation": "enabled",
-        "decision": "The operator's exact-head approval of this policy change accepts the exact protected change of agent-toolkit PR 24925 rebuilt behind PR 24869 and the 24782 rebuild (#3052, batch 38): a Cell whose root the launch guard refuses is parked, marker or not (#5497, #3100). It admits only on the work_placement.py image those two leave."
-      },
-      {
-        "schema": "aeos-accepted-change/v1",
-        "repository": "First-AI-Movers/agent-toolkit",
-        "protected_diff_sha256": "405b2d6a97f6103bde41785b228c19453a9baab5a32c7c6431fae0a3447f436a",
-        "paths": [
-          "scripts/flight_deck/governed_sessions.py"
-        ],
-        "issued_at": "2026-11-29T14:51:00Z",
-        "not_after": "2026-12-06T14:51:00Z",
-        "activation": "enabled",
-        "decision": "The operator's exact-head approval of this policy change accepts the exact protected change of the rebuild of agent-toolkit PR 24628 on main after PR 23979 landed (#3052, batch 39): the governed-sessions roster becomes data outside the protected closure, so a routine Cell add or retire needs no entry (#6949, #3352). It replaces the batch 38 digest 6e7884aa, whose pre-image 23979 changed. A successor carrier with the same protected bytes is admitted on this digest."
-      },
-      {
-        "schema": "aeos-accepted-change/v1",
-        "repository": "First-AI-Movers/agent-toolkit",
-        "protected_diff_sha256": "eea89bac5f3b39bf258609e266dbe92babd53e32a99868c92c4a48e2fbd7168c",
-        "paths": [
-          "scripts/agent_relay/auto_candidates.py"
-        ],
-        "issued_at": "2026-12-02T15:11:00Z",
-        "not_after": "2026-12-09T15:11:00Z",
-        "activation": "enabled",
-        "decision": "The operator's exact-head approval of this policy change accepts the exact protected change of agent-toolkit's Dev04 slot-2 parked-pair count (#3052, batch 40): the reconstruction pass summary leads its typed per-issue parks with their count, so a cycle reason clipped to its tail still says how many pairs it holds (#5804, #5497). A successor carrier with the same protected bytes is admitted on this digest."
+        "decision": "The operator's exact-head approval of this policy change accepts the exact protected change of agent-toolkit's in-cycle receipt base binding (#3052, batch 41): the receipt binds the writer checkout's own HEAD when it is on origin/main, so a ref moved during a 22-minute discovery cannot close the gate with base_sha_verified (#5804, #5497). A successor carrier with the same protected bytes is admitted on this digest."
       }
     ]
   }
