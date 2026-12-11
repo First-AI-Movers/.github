@@ -197,6 +197,18 @@
         "not_after": "2026-12-10T02:55:00Z",
         "activation": "enabled",
         "decision": "The operator's exact-head approval of this policy change accepts the exact protected change of agent-toolkit's in-cycle receipt base binding (#3052, batch 41): the receipt binds the writer checkout's own HEAD when it is on origin/main, so a ref moved during a 22-minute discovery cannot close the gate with base_sha_verified (#5804, #5497). A successor carrier with the same protected bytes is admitted on this digest."
+      },
+      {
+        "schema": "aeos-accepted-change/v1",
+        "repository": "First-AI-Movers/agent-toolkit",
+        "protected_diff_sha256": "97e9f05b4393c1e06befa0562fbfaa1f86de5d49e206663a35f99dce6ca2ca44",
+        "paths": [
+          "scripts/flight_deck/control_admission.py"
+        ],
+        "issued_at": "2026-12-11T12:24:00Z",
+        "not_after": "2026-12-18T12:00:00Z",
+        "activation": "enabled",
+        "decision": "The operator's exact-head approval of this policy change accepts the exact protected change of agent-toolkit commit 609600d1b8 (#3052 comment 7619998671, #28330): a read-only coverage tally in the #2894 control-admission producer that admits, writes and moves nothing, so #4948 W2 clause 4 can be read from state. A successor carrier with the same protected bytes is admitted on this digest."
       }
     ]
   }
