@@ -188,6 +188,30 @@
       {
         "schema": "aeos-accepted-change/v1",
         "repository": "First-AI-Movers/agent-toolkit",
+        "protected_diff_sha256": "87f02f251b082e279c645ce82a133b10a63b5344a81939cb1176ee0d507c5f21",
+        "paths": [
+          "scripts/agent_relay/auto_candidates.py"
+        ],
+        "issued_at": "2026-12-13T08:00:00Z",
+        "not_after": "2026-12-20T08:00:00Z",
+        "activation": "enabled",
+        "decision": "The operator's exact-head approval of this policy change accepts the exact protected change of agent-toolkit #3052 comment 7667414562 (#5144, #4781): the Conductor's placement evaluation reads an active root's log through the node-local placement-log cache, not from page one each turn (Control01: 200 paid requests in 03:30-04:30Z 2026-12-13). Pre blob 297f763c, post a85cd395; a carrier with the same protected bytes is admitted on this digest."
+      },
+      {
+        "schema": "aeos-accepted-change/v1",
+        "repository": "First-AI-Movers/agent-toolkit",
+        "protected_diff_sha256": "7f2550676e585f864f50c1c2cc0a7279fc4d06a5bf56db9041633399c7d619cd",
+        "paths": [
+          "scripts/agent_relay/standing_seat_governor.py"
+        ],
+        "issued_at": "2026-12-13T08:00:00Z",
+        "not_after": "2026-12-20T08:00:00Z",
+        "activation": "enabled",
+        "decision": "The operator's exact-head approval of this policy change accepts the exact protected change of agent-toolkit #3052 comment 7668181041 (#5144): the standing Governor reconstruction reader passes each GitHub response head to the existing request-accounting writer before the body is read. Pre blob 339d91bc, post e5fe691a; a carrier with the same protected bytes is admitted on this digest."
+      },
+      {
+        "schema": "aeos-accepted-change/v1",
+        "repository": "First-AI-Movers/agent-toolkit",
         "protected_diff_sha256": "c0dd94fe3d51c65a093e8fd3a37c030542a5e81d63468b361166d6cd6ac515bb",
         "paths": [
           "scripts/agent_relay/cli.py",
