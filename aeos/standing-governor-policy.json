@@ -209,6 +209,18 @@
         "not_after": "2026-12-18T12:00:00Z",
         "activation": "enabled",
         "decision": "The operator's exact-head approval of this policy change accepts the exact protected change of agent-toolkit commit 609600d1b8 (#3052 comment 7619998671, #28330): a read-only coverage tally in the #2894 control-admission producer that admits, writes and moves nothing, so #4948 W2 clause 4 can be read from state. A successor carrier with the same protected bytes is admitted on this digest."
+      },
+      {
+        "schema": "aeos-accepted-change/v1",
+        "repository": "First-AI-Movers/agent-toolkit",
+        "protected_diff_sha256": "3f6eccca5ca46de14b7de73c7e88240deab36ce2eb55c9a6578ec9fc82bdd16a",
+        "paths": [
+          "scripts/agent_relay/machine_identity.py"
+        ],
+        "issued_at": "2026-12-11T19:15:00Z",
+        "not_after": "2026-12-18T12:00:00Z",
+        "activation": "enabled",
+        "decision": "The operator's exact-head approval of this policy change accepts the exact protected change of agent-toolkit's checks-reader token profile (#3052 comment 7601693362, #24899, #5436): one closed profile, checks:read and nothing else, in scripts/agent_relay/machine_identity.py, so the owner sweep reads a commit's check runs. The broker half is on main (#28125); no permission widens. A successor carrier with the same protected bytes is admitted on this digest."
       }
     ]
   }
