@@ -187,6 +187,22 @@
     "accepted_changes": [
       {
         "schema": "aeos-accepted-change/v1",
+        "repository": "First-AI-Movers/tailnet-policy",
+        "protected_diff_sha256": "c071d3b25b08da74dc033e59691aa4467eadb6527bedc5f61b9daef44858a25f",
+        "paths": [
+          "policy.hujson"
+        ],
+        "issued_at": "2026-12-16T13:34:07Z",
+        "not_after": "2026-12-23T13:34:07Z",
+        "activation": "enabled",
+        "decision": "The operator's exact-head approval of this policy change accepts tailnet-policy PR 31's exact protected change (#3052, #2989): execution-to-display TCP/22 and its policy tests.",
+        "carrier": {
+          "pull_request": 31,
+          "head_sha": "cd2f8e087a4431ea55381f905f46b24941e12961"
+        }
+      },
+      {
+        "schema": "aeos-accepted-change/v1",
         "repository": "First-AI-Movers/agent-toolkit",
         "protected_diff_sha256": "87f02f251b082e279c645ce82a133b10a63b5344a81939cb1176ee0d507c5f21",
         "paths": [
