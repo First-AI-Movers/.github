@@ -99,6 +99,51 @@
       "granted_completion_class": null,
       "execution_mode": "modify",
       "signature": ""
+    },
+    {
+      "schema": "standing-authority/v2",
+      "state": "ACTIVE",
+      "repository": "First-AI-Movers/agent-toolkit",
+      "issue": 26348,
+      "programme_id": "research-to-value-26348-governor",
+      "serial": 1,
+      "not_after": null,
+      "posture": "standing-governor-resident",
+      "parent": null,
+      "source_body_sha256": "a3335f7812a8489d4e26c160057eb5f22ff4645dac7794b05572c4a6154f0b73",
+      "authority": {
+        "repository_read": true,
+        "repository_write": true,
+        "reply_with_evidence": true
+      },
+      "scope": {
+        "allowed": [
+          "repository_read",
+          "repository_write",
+          "reply_with_evidence",
+          "execution_checkout_refresh"
+        ],
+        "forbidden": [
+          "consuming_repositories",
+          "deployment",
+          "external_communication",
+          "identity_or_billing",
+          "infrastructure",
+          "legal_commitment",
+          "merge",
+          "migrations",
+          "public_release",
+          "secrets"
+        ]
+      },
+      "path_envelope": [
+        "data/kali-dataset/"
+      ],
+      "max_active_writers": 1,
+      "max_active_child_prs": 1,
+      "granted_completion_class": null,
+      "execution_mode": "modify",
+      "signature": ""
     }
   ]
 }
